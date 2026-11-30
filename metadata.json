@@ -1,0 +1,6 @@
+{
+  "name": "BOKKO",
+  "description": "Prototype de covoiturage à frais partagés et envoi de colis sur l'axe Dakar – Thiès – AIBD.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

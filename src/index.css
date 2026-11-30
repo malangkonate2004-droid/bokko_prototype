@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+/* Palette extraite du logo BOKKO */
+@theme {
+  --color-primary: #0C6D50;
+  --color-primary-hover: #08533D;
+  --color-primary-light: #E8F3EF;
+  --color-primary-border: #BBDCD0;
+
+  --color-accent: #F7B802;
+  --color-accent-hover: #DDA400;
+  --color-accent-light: #FEF6DC;
+  --color-accent-text: #594100;
+
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: #0F172A;
+    background-color: #FAFAFA;
+  }
+
+  /* Focus accessible au clavier */
+  :focus-visible {
+    outline: 2px solid #0C6D50;
+    outline-offset: 2px;
+  }
+
+  /* Chiffres tabulaires pour aligner les montants et horaires */
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Masquer la barre de défilement sur les rubans horizontaux mobiles */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
